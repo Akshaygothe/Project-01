@@ -3,3 +3,31 @@
 1759851275778 : GET : /api/users
 1759851337386 : POST : /api/users
 1759851419714 : ::1: GET : /api/users
+1759909407850 : ::1: GET : /api/users
+1759909704195 : ::1: GET : /api/users
+1759909886891 : ::1: GET : /api/users
+1759910480009 : ::1: GET : /api/users
+1759911203589 : ::1: POST : /api/users
+1759911629476 : ::1: POST : /api/users
+1759911637108 : ::1: POST : /api/users
+1759912086305 : ::1: GET : /api/users/2000
+1759912095045 : ::1: GET : /api/users/2
+1760013676359 : ::1: POST : /api/users
+1760013936632 : ::1: POST : /api/users
+1760014047217 : ::1: POST : /api/users
+1760014472282 : ::1: GET : /users
+1760014472498 : ::1: GET : /favicon.ico
+1760014521804 : ::1: POST : /api/users
+1760014531335 : ::1: GET : /users
+1760014658597 : ::1: GET : /api/users
+1760014956866 : ::1: GET : /api/users/68e7ad6c3d3848c9af6fa1c8
+1760020621614 : ::1: PATCH : /api/users/68e7ad6c3d3848c9af6fa1c8
+1760020835216 : ::1: DELETE : /api/users/6
+1760020922034 : ::1: DELETE : /api/users/68e7ad6c3d3848c9af6fa1c8
+1760109481393 : ::1: GET : /api/users
+1760109521074 : ::1: POST : /api/users
+1760109609132 : ::1: POST : /api/users
+1760109632991 : ::1: GET : /api/users/68e7ad6c3d3848c9af6fa1c8
+1760109666957 : ::1: GET : /api/users/68e924295fa058fc42a5a8ae
+1760109775116 : ::1: PATCH : /api/users/68e924295fa058fc42a5a8ae
+1760109796774 : ::1: DELETE : /api/users/68e924295fa058fc42a5a8ae
