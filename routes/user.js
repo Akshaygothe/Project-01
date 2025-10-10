@@ -1,0 +1,22 @@
+/** @format */
+
+const express = require("express");
+const router = express.Router();
+const {
+  handleGetAllUsers,
+  handleGetUserById,
+  handleUpdateUserById,
+  handleDeleteByUserId,
+  handleCreateUser,
+} = require("../controllers/user");
+
+// REST API
+router.route("/").get(handleGetAllUsers).post(handleCreateUser);
+
+router
+  .route("/:id")
+  .get(handleGetUserById)
+  .patch(handleUpdateUserById)
+  .delete(handleDeleteByUserId);
+
+module.exports = router;
